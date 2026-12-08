@@ -198,4 +198,5 @@ Feedstock Maintainers
 
 * [@hmaarrfk](https://github.com/hmaarrfk/)
 * [@isuruf](https://github.com/isuruf/)
+* [@traversaro](https://github.com/traversaro/)
 
